@@ -1,0 +1,25 @@
+# GardenFieldCAD V1.3 静态托管响应头（Cloudflare Pages `_headers` 语法）
+# 仅用于 HTTPS 静态托管（Cloudflare Pages）；本地 vite preview 不会应用本文件。
+# 说明：/assets/* 文件名带内容哈希 → 可长期 immutable；sw.js / index.html / manifest 必须每次重新校验（保证更新检测）。
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/sw.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/manifest.webmanifest
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/icons/*
+  Cache-Control: public, max-age=86400

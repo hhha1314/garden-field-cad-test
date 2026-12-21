@@ -1,0 +1,14 @@
+{
+  "name": "庭院现场测量 CAD",
+  "short_name": "现场CAD",
+  "description": "现场逐边输入边长与转角，实时生成真实尺寸庭院 CAD 平面图",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f2f5f3",
+  "theme_color": "#1a7f5a",
+  "orientation": "any",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
