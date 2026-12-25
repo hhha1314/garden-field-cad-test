@@ -9,7 +9,7 @@
  *    并清理已知旧版缓存 garden-field-cad-v1；绝不触碰 IndexedDB 与其他应用的缓存。
  *  - fetch：导航 → 当前版本缓存的 index.html；静态资源 → 当前版本缓存 → 上一代缓存 → 网络（写回当前版本缓存）。
  */
-const VERSION = "8f9aadabcf";
+const VERSION = "d05972f042";
 const CACHE_PREFIX = 'gfc-app-';
 const CACHE = CACHE_PREFIX + VERSION;
 /** 明确属于 GardenFieldCAD 的旧版缓存（只清理这些名字，不做通配。） */
